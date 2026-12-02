@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart UI</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">    
+    <script src = "script.js" defer></script>
+</head>
+<body> 
+     <div class="container">
+        <div class = "cart-header">
+            <h1>Shopping Cart</h1>
+             <span class = "item-count" id = "itemCount" > 3 items</span>
+        </div>
+        <div class = "empty-cart" id = "emptyCart" style = "display: none">
+            <i class = "fa-solid fa-cart-shopping"></i>
+            <h2>Your cart is empty</h2>
+        </div>
+        <div class = "cart-items" id = "cartItems"> 
+            <!-- Cart items will be dynamically added here -->
+        <div class = "cart-item">
+                <img src = "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200&h=200&fit=crop" alt = "Wireless Headphones">
+             <div class = "item-info"  > 
+                <h3>Wireless Headphones</h3>
+                <p class = "price">$99.99</p>
+             </div>
+             <div class = "quantity-controls">
+                <button class = "qty-btn" data-action = "decrease">
+                    <i class = "fa-solid fa-minus"></i>
+                </button>
+                <span class = "quantity">1</span>
+                <button class = "qty-btn" data-action = "increase">
+                    <i class = "fa-solid fa-plus"></i>
+                </button>
+             </div>
+            <div class = "item-total">$99.99</div>
+            <button class = "remove-btn">
+                <i class = "fa-solid fa-trash"></i>
+            </button>
+         </div>
+
+         <div class = "cart-item">
+                <img src = "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&h=200&fit=crop" alt = "Wireless Headphones">
+             <div class = "item-info"  > 
+                <h3>Wireless Headphones</h3>
+                <p class = "price">$99.99</p>
+             </div>
+             <div class = "quantity-controls">
+                <button class = "qty-btn" data-action = "decrease">
+                    <i class = "fa-solid fa-minus"></i>
+                </button>
+                <span class = "quantity">1</span>
+                <button class = "qty-btn" data-action = "increase">
+                    <i class = "fa-solid fa-plus"></i>
+                </button>
+             </div>
+            <div class = "item-total">$99.99</div>
+            <button class = "remove-btn">
+                <i class = "fa-solid fa-trash"></i>
+            </button>
+         </div>
+
+         <div class = "cart-item">
+                <img src = "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200&h=200&fit=crop" alt = "Wireless Headphones">
+             <div class = "item-info"  > 
+                <h3>Wireless Headphones</h3>
+                <p class = "price">$99.99</p>
+             </div>
+             <div class = "quantity-controls">
+                <button class = "qty-btn" data-action = "decrease">
+                    <i class = "fa-solid fa-minus"></i>
+                </button>
+                <span class = "quantity">1</span>
+                <button class = "qty-btn" data-action = "increase">
+                    <i class = "fa-solid fa-plus"></i>
+                </button>
+             </div>
+            <div class = "item-total">$99.99</div>
+            <button class = "remove-btn">
+                <i class = "fa-solid fa-trash"></i>
+            </button>
+         </div>
+        
+        </div>
+        <div class = "cart-summary">
+            <div class = "summary-row">
+                <span> subtotal</span>
+                <span id = "subtotal">$299.97</span>   
+            </div>
+            <div class = "summary-row">
+                <span> Shipping</span>
+                <span>$10.00</span>   
+            </div>
+            <div class = "summary-row total">
+                <span> total</span>
+                <span id = "total">$309.97</span>   
+            </div>
+            <button class = "checkout-btn">Checkout</button>
+        </div>
+     </div>
+</body>
+</html>
